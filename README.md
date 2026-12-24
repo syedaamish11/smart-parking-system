@@ -2,7 +2,6 @@
 
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat&logo=python&logoColor=white)](https://python.org)
 [![SQL](https://img.shields.io/badge/Database-SQLite%20%7C%20PostgreSQL-003B57?style=flat&logo=sqlite&logoColor=white)](https://sqlite.org)
-[![Tests](https://img.shields.io/badge/Tests-Passing-success?style=flat&logo=githubactions&logoColor=white)](#)
 [![Focus](https://img.shields.io/badge/Focus-Database%20Design%20%7C%20Automation-orange)](#)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
